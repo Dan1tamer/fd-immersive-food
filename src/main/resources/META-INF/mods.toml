@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="fdimmersivefood"
+version="1.0.0"
+displayName="FD Immersive Food"
+description='''
+Addon for Farmer's Delight, made from the "FD Immersive Food" resource pack.
+Immersive first-person eating animations (3D models, arms, bites) for the hamburger,
+stuffed pumpkin, bone broth, roast chicken and honey glazed ham.
+The food itself and its recipes still come from Farmer's Delight.
+'''
+
+[[dependencies.fdimmersivefood]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.fdimmersivefood]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.fdimmersivefood]]
+modId="farmersdelight"
+mandatory=true
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
